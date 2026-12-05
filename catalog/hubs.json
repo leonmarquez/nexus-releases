@@ -1,0 +1,261 @@
+[
+  {
+    "id": "wow",
+    "name": "World of Warcraft",
+    "match": {
+      "battlenet": [
+        "wow",
+        "wowf",
+        "wow_classic",
+        "wow_anniversary",
+        "wow_classic_era"
+      ]
+    },
+    "tabs": [
+      {
+        "type": "addons",
+        "id": "addons",
+        "title": "Addons",
+        "flavors": [
+          {
+            "id": "retail",
+            "name": "Retail",
+            "folder": "{install}/_retail_/Interface/AddOns",
+            "uids": [
+              "wow"
+            ]
+          },
+          {
+            "id": "forever",
+            "name": "Forever",
+            "folder": "{install}/_forever_/Interface/AddOns",
+            "classic": true,
+            "compat": [
+              "1.60"
+            ],
+            "uids": [
+              "wowf"
+            ]
+          },
+          {
+            "id": "classic",
+            "name": "Classic",
+            "folder": "{install}/_classic_/Interface/AddOns",
+            "classic": true,
+            "uids": [
+              "wow_classic"
+            ]
+          },
+          {
+            "id": "anniversary",
+            "name": "Classic Anniversary",
+            "folder": "{install}/_anniversary_/Interface/AddOns",
+            "classic": true,
+            "compat": [
+              "2.5"
+            ],
+            "uids": [
+              "wow_anniversary"
+            ]
+          },
+          {
+            "id": "classic_era",
+            "name": "Classic Era",
+            "folder": "{install}/_classic_era_/Interface/AddOns",
+            "classic": true,
+            "compat": [
+              "1.13",
+              "1.14",
+              "1.15"
+            ],
+            "uids": [
+              "wow_classic_era"
+            ]
+          }
+        ],
+        "sources": [
+          "wowinterface"
+        ],
+        "categories": [
+          {
+            "id": "combat",
+            "name": "Kampf & Raids",
+            "wowi": [
+              "25",
+              "45",
+              "112",
+              "22",
+              "149",
+              "150",
+              "151"
+            ]
+          },
+          {
+            "id": "ui",
+            "name": "Oberfläche",
+            "wowi": [
+              "17",
+              "21",
+              "19",
+              "113",
+              "127",
+              "128",
+              "129",
+              "147",
+              "154"
+            ]
+          },
+          {
+            "id": "bags",
+            "name": "Taschen & Inventar",
+            "wowi": [
+              "20",
+              "97"
+            ]
+          },
+          {
+            "id": "map",
+            "name": "Karte & Quests",
+            "wowi": [
+              "24",
+              "18",
+              "138"
+            ]
+          },
+          {
+            "id": "classes",
+            "name": "Klassen",
+            "wowi": [
+              "56",
+              "57",
+              "58",
+              "59",
+              "60",
+              "61",
+              "62",
+              "63",
+              "64",
+              "120",
+              "152",
+              "157"
+            ]
+          },
+          {
+            "id": "trade",
+            "name": "Berufe & Handel",
+            "wowi": [
+              "40",
+              "94"
+            ]
+          },
+          {
+            "id": "social",
+            "name": "Chat & Gruppe",
+            "wowi": [
+              "55",
+              "95"
+            ]
+          },
+          {
+            "id": "info",
+            "name": "Tooltips & Infos",
+            "wowi": [
+              "98",
+              "26",
+              "108",
+              "99",
+              "86",
+              "111"
+            ]
+          },
+          {
+            "id": "pvp",
+            "name": "PvP",
+            "wowi": [
+              "96"
+            ]
+          },
+          {
+            "id": "collect",
+            "name": "Sammeln & Spaß",
+            "wowi": [
+              "146",
+              "100",
+              "155",
+              "114"
+            ]
+          },
+          {
+            "id": "forever",
+            "name": "Für Forever",
+            "wowi": [
+              "166"
+            ]
+          },
+          {
+            "id": "plugins",
+            "name": "Plugins",
+            "wowi": [
+              "33"
+            ]
+          },
+          {
+            "id": "dev",
+            "name": "Bibliotheken",
+            "wowi": [
+              "53",
+              "35"
+            ]
+          }
+        ],
+        "hidden": [
+          "53",
+          "35"
+        ]
+      },
+      {
+        "type": "links",
+        "id": "guides",
+        "title": "Guides",
+        "items": [
+          {
+            "title": "Klassen-Guides",
+            "site": "Wowhead",
+            "desc": "Talente, Rotation und Ausrüstung für jede Spezialisierung.",
+            "url": "https://www.wowhead.com/de/guides/classes"
+          },
+          {
+            "title": "Raid- und Dungeon-Guides",
+            "site": "Icy Veins",
+            "desc": "Taktiken für alle Bosse, kurz erklärt.",
+            "url": "https://www.icy-veins.com/wow/"
+          },
+          {
+            "title": "Mythisch+ diese Woche",
+            "site": "Raider.IO",
+            "desc": "Aktuelle Affixe, Bestenlisten und Dungeon-Routen.",
+            "url": "https://raider.io/weekly-affixes"
+          },
+          {
+            "title": "Berufe leveln",
+            "site": "Wowhead",
+            "desc": "Der schnellste Weg auf die maximale Stufe.",
+            "url": "https://www.wowhead.com/de/guides/professions"
+          },
+          {
+            "title": "Addon-Einsteiger",
+            "site": "Wowhead",
+            "desc": "Welche Addons sich zum Start lohnen.",
+            "url": "https://www.wowhead.com/de/guides/best-addons"
+          },
+          {
+            "title": "Patch-Notizen",
+            "site": "Blizzard",
+            "desc": "Was sich mit dem letzten Patch geändert hat.",
+            "url": "https://worldofwarcraft.blizzard.com/de-de/news"
+          }
+        ]
+      }
+    ]
+  }
+]
