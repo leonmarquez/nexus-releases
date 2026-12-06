@@ -35,7 +35,8 @@
             ],
             "uids": [
               "wowf"
-            ]
+            ],
+            "curseforge": 88568
           },
           {
             "id": "classic",
@@ -74,7 +75,8 @@
           }
         ],
         "sources": [
-          "wowinterface"
+          "wowinterface",
+          "curseforge"
         ],
         "categories": [
           {
